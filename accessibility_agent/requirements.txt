@@ -1,0 +1,19 @@
+google-cloud-speech>=2.33.0
+google-cloud-texttospeech>=2.29.0
+google-cloud-firestore>=2.21.0
+streamlit==1.32.0
+streamlit-folium==0.15.1
+folium==0.15.1
+geopy==2.4.1
+requests==2.31.0
+python-dotenv==1.0.0
+firebase-admin>=6.0.0
+gTTS==2.5.1
+geocoder>=1.38.1  # For IP-based geolocation fallback
+python-jose[cryptography]>=3.3.0
+python-multipart>=0.0.5
+passlib[bcrypt]>=1.7.4
+Pillow>=9.3.0
+streamlit-js-eval>=0.1.5
+streamlit-extras>=0.3.0,<1.0.0
+pandas==2.1.4

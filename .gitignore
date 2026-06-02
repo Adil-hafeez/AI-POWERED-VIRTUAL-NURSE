@@ -1,0 +1,19 @@
+node_modules/
+.next/
+.env
+.env.*
+!.env.example
+__pycache__/
+env/
+venv/
+*.log
+.DS_Store
+build/
+dist/
+coverage/
+.vercel/
+# Secrets
+tts/nurse-backend/nursetts.json
+3d/nurse-backend/nursetts.json
+**/nursetts.json
+accessibility_agent/accessibility-agent-*.json
